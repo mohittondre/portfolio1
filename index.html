@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mohit T. — Portfolio</title>
+
+  <!-- External fonts (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <input type="checkbox" id="theme-toggle" aria-label="Toggle day/night"/>
+
+  <div class="site">
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo" aria-hidden="true">
+          <!-- simple logo mark + name -->
+          <img class="logo-mark" viewBox="0 0 48 48" width="36" height="36" src ="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Eo_circle_blue_letter-m.svg/1200px-Eo_circle_blue_letter-m.svg.png" aria-hidden="true">
+            <circle cx="24" cy="24" r="22" fill="currentColor" opacity="0.12"></circle>
+            <path d="M14 34 L24 14 L34 34 Z" fill="currentColor" />
+        </img>
+          <span class="brand">Mohit T.</span>
+        </div>
+
+        <nav class="main-nav" role="navigation" aria-label="Primary">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-controls">
+          <!-- Day/Night toggle label -->
+          <label for="theme-toggle" class="toggle">
+            <span class="sun" aria-hidden="true"></span>
+            <span class="moon" aria-hidden="true"></span>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <section id="home" class="home section reveal">
+        <div class="container home-grid">
+          <div class="home-intro">
+            <h1 class="title"><span class="accent">Mohit Tondre</span></h1>
+            <P><b>Software Development Engineer | MERN STACK</b></P>
+            <p class="lead">
+              MERN stack developer building intuitive, performant, and accessible web experiences.
+              I love animations, clean UI and solving problems with elegant code.</p>
+
+              <p>I'm a recently graduate engineer and software developer. I build responsive UI, enjoy
+              animations and improving UX. I specialise in JavaScript, React, Node.js and MongoDB.
+            </p>
+
+            <P>Here are My Social Handles.</P>
+
+            <div class="home-actions">
+              <!-- Resume download (uses download attribute) -->
+              <a class="btn primary" href="assets/resume.pdf" download>Download Resume</a>
+
+      <!-- Social icons -->
+              <div class="social">
+                <a href="https://github.com/mohittondre" target="_blank" rel="noopener" aria-label="GitHub">
+                  <!-- GitHub SVG -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.73.5.9 5.33.9 11.6c0 4.8 3.1 8.9 7.4 10.3.5.1.7-.2.7-.5v-1.8c-3 .7-3.7-1.4-3.7-1.4-.5-1.1-1.2-1.4-1.2-1.4-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1 1.6-.7 1.9-1 .1-.7.4-1 .7-1.2-2.4-.3-4.9-1.2-4.9-5.3 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3 0 0 .9-.3 3 .9.9-.2 1.9-.3 2.9-.3s2 .1 2.9.3c2.1-1.2 3-.9 3-.9.6 1.5.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.1-2.5 5-4.9 5.3.4.4.8 1 .8 2v3c0 .3.2.7.8.5 4.3-1.4 7.4-5.5 7.4-10.3C23.1 5.3 18.3.5 12 .5z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/mohit-tondre-28194a299/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <!-- LinkedIn SVG -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.2 8H4.8V24H.2zM8.98 8h4.4v2.2h.1c.6-1.2 2-2.2 4-2.2 4.3 0 5.1 2.8 5.1 6.4V24H18v-7.7c0-1.8 0-4.2-2.6-4.2-2.6 0-3 2-3 4.1V24H8.98z"/></svg>
+                </a>
+                <a href="https://x.com/MohiiiiitT" target="_blank" rel="noopener" aria-label="Twitter">
+                  <!-- Twitter SVG -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 4.6a9.6 9.6 0 0 1-2.8.8A4.9 4.9 0 0 0 23.3 3a9.8 9.8 0 0 1-3.1 1.2 4.9 4.9 0 0 0-8.3 4.5A13.9 13.9 0 0 1 1.7 3.1 4.9 4.9 0 0 0 3.2 9.8a4.9 4.9 0 0 1-2.2-.6v.1a4.9 4.9 0 0 0 3.9 4.8 4.9 4.9 0 0 1-2.2.1 4.9 4.9 0 0 0 4.6 3.4A9.8 9.8 0 0 1 0 20a13.9 13.9 0 0 0 7.5 2.2c9 0 13.9-7.5 13.9-14V6.1A10 10 0 0 0 24 4.6z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/mohiiit_tondre/" target="_blank" rel="noopener" aria-label="Instagram">
+                  <!-- Instagram SVG -->
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Profile image with transitions/animation -->
+          <div class="home-avatar">
+            <div class="avatar-frame">
+              <img src="/assets/mohit.jpg" alt="Mohit profile" class="avatar" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+    <section id="about" class="about section reveal">
+        <div class="container">
+          <h2 class="section-title">About</h2>
+          <div class="about-grid">
+            <div class="about-text">
+                <p>I’m a MERN Stack Web Developer with a strong foundation in Data Structures and Algorithms (DSA).</p>
+                
+                <p>currently focused on building scalable and user-friendly web applications.</p>
+
+                <p>I recently completed projects like Venusphere and a stock trading platform, and I’m constantly working to enhance my skills in both frontend and backend development. </p>
+
+                <p>With a solid understanding of JavaScript, React, Node.js, and MongoDB, along with proficiency in problem-solving and competitive programming, I am actively preparing for opportunities at top tech companies. I believe in lifelong learning, teamwork, and creating impactful digital solutions.</p>
+              <p>
+                I aim to deliver maintainable code and scalable architecture for product-based companies.
+              </p>
+
+              <a class="btn outline" href="https://mohittondre.github.io/Portfolio/">Read more</a>
+            </div>
+
+            <div class="about-image">
+              <img src="assets/mohit.jpg" alt="Profile image" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="skills section reveal">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+
+          <div class="skills-grid">
+            <!-- Skill card -->
+            <div class="skill-card">
+              <div class="skill-head">
+                <span>JavaScript</span>
+                <span class="percent">90%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-head">
+                <span>React</span>
+                <span class="percent">88%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" style="width: 88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-head">
+                <span>Node.js</span>
+                <span class="percent">80%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-head">
+                <span>MongoDB</span>
+                <span class="percent">75%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" style="width: 75%"></div>
+              </div>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-head">
+                <span>CSS / UI</span>
+                <span class="percent">85%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section id="certifications" class="certs section reveal">
+        <div class="container">
+          <h2 class="section-title">Certifications</h2>
+
+          <div class="cert-grid">
+            <!-- Each card contains a button that opens an asset file (no JS listeners) -->
+            <article class="cert-card">
+              <h3>Full-Stack Web Development</h3>
+              <p>Course: MERN STACK — 2024</p>
+              <a class="btn small" href="assets/fullstack.pdf" target="_blank" rel="noopener">View Certificate</a>
+            </article>
+
+            <article class="cert-card">
+              <h3>Frontend Development</h3>
+              <p>Course: FULL STACK— 2023</p>
+              <a class="btn small" href="assets/fullstack.pdf" target="_blank" rel="noopener">View Certificate</a>
+            </article>
+
+            <article class="cert-card">
+              <h3>Data Structures & Algorithms</h3>
+              <p>Course: DSA</p>
+              <a class="btn small" href="assets/dsa.pdf" target="_blank" rel="noopener">View Certificate</a>
+            </article>
+
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="projects section reveal">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+
+          <div class="projects-grid">
+            <!-- 7 project cards -->
+            <article class="project-card">
+              <div class="project-media" aria-hidden="true">
+                <img src="/assets/venuesphere.png" alt="">
+              </div>
+              <div class="project-body">
+                <h3>Venusphere</h3>
+                <p>Venue management web app (MERN).</p>
+                <div class="project-actions">
+                  <a href="https://github.com/mohittondre/VenueSphere" class="btn small outline">Preview</a>
+                  <a href="https://github.com/mohittondre/VenueSphere" class="btn small">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media"><img src="/assets/zerodha.png" alt=""></div>
+              <div class="project-body">
+                <h3>Zerodha Clone</h3>
+                <p>Trading UI clone with charts & auth.</p>
+                <div class="project-actions">
+                  <a href="https://github.com/mohittondre/Portfolio" class="btn small outline">Preview</a>
+                  <a href="https://github.com/mohittondre/Portfolio" class="btn small">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media"><img src="/assets/portfolio.png" alt=""></div>
+              <div class="project-body">
+                <h3>Portfolio v2</h3>
+                <p>Animated single-page portfolio with theme toggle.</p>
+                <div class="project-actions">
+                  <a href="https://mohittondre.github.io/Portfolio/" class="btn small outline">Preview</a>
+                  <a href="https://github.com/mohittondre/Portfolio" class="btn small">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media"><img src="/assets/event.jpg" alt=""></div>
+              <div class="project-body">
+                <h3>Momento</h3>
+                <p>Manage events dates</p>
+                <div class="project-actions">
+                  <a href="https://github.com/mohittondre/event-management-project-" class="btn small outline">Preview</a>
+                  <a href="https://github.com/mohittondre/event-management-project-" class="btn small">Code</a>
+                </div>
+              </div>
+            </article> 
+            
+             <article class="project-card">
+              <div class="project-media"><img src="/assets/dragon.png" alt=""></div>
+              <div class="project-body">
+                <h3>Intreactive dragon(UI)</h3>
+                <p>It's UI project,
+                   fully responsive</p>
+                <div class="project-actions">
+                  <a href="https://github.com/mohittondre/Interactive-Dragon" class="btn small outline">Preview</a>
+                  <a href="https://github.com/mohittondre/Interactive-Dragon" class="btn small">Code</a>
+                </div>
+              </div>
+            </article> 
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="contact section reveal">
+        <div class="container">
+          <h2 class="section-title">Contact</h2>
+
+          <form class="contact-form" action="#" method="post" onsubmit="return false;">
+            <label>
+              <span class="label">Name</span>
+              <input type="text" name="name" placeholder="Your name" required>
+            </label>
+
+            <label>
+              <span class="label">Email</span>
+              <input type="email" name="email" placeholder="example@gmail.com" required>
+            </label>
+
+            <label>
+              <span class="label">Message</span>
+              <textarea name="message" rows="6" placeholder="Write your message..." required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button class="btn primary" type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="contact-info">
+          <p>&copy; <span id="year">2025</span> Mohit T.</p>
+        </div>
+
+        <div class="footer-actions">
+          <!-- Call & Email buttons -->
+          <a class="btn small call" href="tel:+917264878210">Call</a>
+          <a class="btn small mail" href="mailto:mohittondre214@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

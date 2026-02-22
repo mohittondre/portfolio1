@@ -1,0 +1,16 @@
+
+## 📂 Project Structure
+
+```bash
+Portfolio/
+│── index.html       # Main portfolio page
+│── style.css        # Styling, animations, responsive design
+│── /assets
+│    ├── profile.jpg # Profile image
+│    ├── resume.pdf  # Resume file
+│    ├── cert1.png   # Certification images
+│    ├── cert2.png
+│    ├── cert3.png
+│    └── projects/   # Project preview images
+```
+
